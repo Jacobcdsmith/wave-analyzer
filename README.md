@@ -23,8 +23,8 @@
 
 ## ✨ Features
 
-- **7 Visualization Modes**
-  - Waveform, Spectrum, 3D Waterfall, SDR Waterfall, IQ Constellation, Radar Spectrum, Phase Space
+- **24 Visualization Modes**
+  - Waveform, RF Spectrum, 3D Waterfall, SDR Waterfall, I/Q Plot, Radar Plot, Phase Space, Lissajous, Particle Spectrum, Neon Rings, Matrix Rain, Starfield, Vinyl, Liquid Blob, Sound Rings, Fireworks, Hex Grid, Mandala, Pulse Heart, DNA Helix, Electric Arc, Fountain, Strings, Audio Orb
 - **Interactive Spectrum**
   - Pinch-to-zoom and pan frequency axis with reset button and live range readout
   - Frequency / dB grid overlays for precise measurement
@@ -54,7 +54,7 @@ AudioRecord → SpectrumProcessor → FFT → StateFlow → Compose Canvas
 | `AudioAnalyzerViewModel` | Audio capture, state coordination, zoom/pan logic |
 | `dsp/SpectrumProcessor` | Windowing, FFT, dB conversion, peak-hold, waterfall |
 | `dsp/FFT` | In-place Cooley-Tukey transform |
-| `ui/visualizations` | 7 Canvas-based composables |
+| `ui/visualizations` | 24 Canvas-based composables |
 | `ai/AIService` | OkHttp-based Gemini API client |
 | `screens/*` | Monitor, Capture, Engine, Remote tabs |
 
